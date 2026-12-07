@@ -1,0 +1,7 @@
+in_scope:
+  - "*.example.com"
+  - "example.com"
+out_of_scope:
+  - "legacy.example.com"
+rate:
+  requests_per_second: 5
